@@ -120,4 +120,53 @@ down_pad.addEventListener("click", (e) => {
 special_btn.addEventListener("click", (e) => {
   console.log("special clicked");
   console.log(e.target.className);
+  if (e.target.className === "equals") {
+    if (first_edge == false && nums1_flag == false) {
+      if (temp_num != "") {
+        nums1 = temp_num;
+        nums1_flag = true;
+        temp_num = "";
+        display_content = nums1;
+        display();
+        return;
+      } else {
+        display_content = "0";
+        display();
+        return;
+      }
+    }
+    if (temp_num != "") {
+      nums2 = temp_num;
+      nums2_flag = true;
+      temp_num = "";
+      console.log("nums2:", nums2);
+
+      //calculate
+      result = calculate(nums1, nums2, op);
+      nums1 = result.toString();
+      display_content = nums1;
+      display();
+      console.log("result:", result);
+    } else {
+      display_content = nums1;
+      display();
+      return;
+    }
+  } else if (e.target.className === "ac") {
+    //reset all
+    nums1_flag = false;
+    nums2_flag = false;
+    oper_flag = false;
+    result_flag = false;
+    first_edge = true;
+    nums2_second_edge = false;
+    temp_num = "";
+    nums1 = "";
+    nums2 = "";
+    op = "";
+    result = "";
+    display_content = "0";
+    zero_flag = false;
+    display();
+  }
 });

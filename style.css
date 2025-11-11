@@ -97,7 +97,7 @@
   border: none;
   cursor: pointer;
 }
-.display_screen p {
+.display_screen {
   font-size: 30px;
   padding: 10px;
 }
