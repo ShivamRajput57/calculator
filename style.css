@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 500px;
+  background-color: rgb(41, 64, 134);
+
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.display_screen {
+  width: 90%;
+  height: 50px;
+  background-color: azure;
+  margin: 0% auto;
+  text-align: end;
+  align-content: end;
+}
+
+.spcial_btn {
+  width: 90%;
+  display: flex;
+  margin: 0 auto;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* .num_pad{
+    display: inline-flex;
+    width: 50%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-content: space-between;
+    row-gap: 20px;
+    margin-top: 20px;
+}
+.operators{
+    width: 40%;
+    display:inline-flex;
+    flex-direction: column;
+    margin-left: 20px;
+    align-content: center;
+    justify-content: center;
+} */
+
+.down {
+  display: block;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.num_pad {
+  width: 70%;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 20px;
+  margin: 0 auto;
+  margin-right: 10px;
+  margin-top: 20px;
+}
+
+.operators {
+  width: 25%;
+  height: 260px;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 20px;
+  align-items: center;
+}
+.num_pad button,
+.operators button {
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+.num_pad button {
+  width: 80px;
+  height: 60px;
+}
+.operators button {
+  width: 60px;
+  height: 60px;
+}
+
+.spcial_btn button {
+  width: 100px;
+  height: 60px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+.display_screen p {
+  font-size: 30px;
+  padding: 10px;
+}
